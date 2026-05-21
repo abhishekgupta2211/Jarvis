@@ -1,48 +1,71 @@
 name: assis
-description: "AI Assistant App"
+description: JARVIS Personal AI Assistant
 
 publish_to: 'none'
 
 version: 1.0.0+1
 
 environment:
-  sdk: ^3.11.5
+  sdk: '>=3.11.5 <4.0.0'
 
 dependencies:
   flutter:
     sdk: flutter
 
+  # UI & Screen utility
+  flutter_screenutil: ^5.9.0
   cupertino_icons: ^1.0.8
-
   provider: ^6.1.2
+  avatar_glow: ^3.0.1
 
+  # Voice
   speech_to_text: ^7.0.0
-
   flutter_tts: ^4.0.2
 
-  torch_light: ^1.1.0
-
-  installed_apps: ^1.5.0
-  android_intent_plus: ^5.3.0
-  intl: ^0.20.2
-  battery_plus: ^6.0.2
+  # Permissions
   permission_handler: ^11.3.1
 
-  avatar_glow: ^3.0.1
-  google_generative_ai: ^0.4.0
-  shared_preferences: ^2.2.2
+  # Android intents & URL
+  android_intent_plus: ^5.3.0
+  url_launcher: ^6.2.6
+
+  # Date/time
+  intl: ^0.19.0
+
+  # Device info
+  battery_plus: ^6.0.1
   connectivity_plus: ^6.0.3
   device_info_plus: ^10.1.0
-  url_launcher: ^6.3.0
-  flutter_contacts: ^1.1.9
+
+  # Apps
+  installed_apps: ^1.5.0
+
+  # AI
+  google_generative_ai: ^0.4.3
+
+  # Storage
+  shared_preferences: ^2.2.3
+
+  # Contacts
+  flutter_contacts: ^1.1.9+1
+
+  # Background Support
   flutter_background: ^1.2.0
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-
   flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/logo.png"
+  min_sdk_android: 21
 
 flutter:
-
   uses-material-design: true
+
+  assets:
+    - assets/icon/logo.png
